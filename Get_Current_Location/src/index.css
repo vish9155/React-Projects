@@ -1,0 +1,107 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+.main{
+   height:100vh;
+  width: 100vw;
+  background:lightcoral ;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+.location{
+  height: 90%;
+  width: 90%;
+  box-shadow: 1px 1px 12px #fdfcfd;
+  overflow: scroll;
+}
+.location::-webkit-scrollbar{
+  display: none;
+}
+.hourly{
+  height: 100%;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+  gap: 5px;
+}
+.btnfield{
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: lightslategrey;
+}
+.btnfield button{
+  border: none;
+  outline: none;
+  height: 50px;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  width: 25%;
+  cursor: pointer;
+  border-radius: 10px;
+  background-color: lightgrey;
+  box-shadow: 1px 1px 12px lightcyan;
+}
+.btnfield button:hover{
+
+  background-color: rgb(180, 161, 161);
+
+}
+.locationInfo{
+  width: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+margin: auto;
+padding:20px 0 ;
+}
+.forecast{
+  height: 90%;
+  width: 90%;
+  margin: auto;
+  padding: 10px 0;
+  
+}
+.cardaily{
+  width: 100%;
+  padding: 20px 0;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.hourcard{
+  width: 100%;
+  height: 100%;
+  box-shadow: 1px 1px 10px rgb(252, 252, 252);
+ /* // margin: 10px 10px 0 12px; */
+  background-color: rgb(88, 158, 216);
+}
+.hourcard .imgbox{
+  height: 100px;
+  width: 100px;
+}
+.hourcard .imgbox img{
+  width: 100%;
+  height: 100%;
+  margin: auto;
+  object-fit: cover;
+}
+.hourcard .info{
+  
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding-bottom: 10px;
+  flex-direction: column;
+}

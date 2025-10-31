@@ -1,0 +1,267 @@
+*{
+  margin: 0;
+  padding: 0;
+
+}
+
+nav{
+  width: 100%;
+  height: 70px;
+  background-color: aquamarine;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+ul{
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo{
+  margin: 20px 70px;
+  font-size: 2rem;
+  width: 100%;
+  
+ 
+}
+.logo .link{
+  color: black;
+  text-decoration: none;
+}
+.links{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: 0 50px;
+}
+.links .link{
+  text-decoration: none;
+  color: black;
+  font-size: 1.2rem;
+  
+}
+
+.links .link.active{
+
+  font-weight: bold;
+
+}
+
+.cart{
+  display: flex;
+  align-items: center;
+  justify-content:space-between;
+  width: 20%;
+  position: relative;
+}
+.carticon{
+  font-size: 2rem;
+  cursor: pointer; 
+}
+.cart-item-count{
+  height: 20px;
+  width: 20px;
+  background-color: coral;
+  text-align: center;
+  border-radius: 50%;
+  position: absolute;
+  top: -10px ;
+  left: 30px;
+  cursor: pointer;
+}
+.cards{
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(320px,1fr));
+  gap: 20px;
+ height: 100%;
+ width: 100%;
+ 
+}
+.card{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin:30px auto 20px auto;
+  padding: 10px 0;
+}
+.info{
+  height: 100%;
+  width: 100%;
+  background-color: rgb(233, 230, 230);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+  transition: transform .4s;
+  box-shadow: 1px 1px 5px #fdfdfd;
+}
+.info:hover{
+  transform: translateY(-10px);
+}
+
+.img-box img{
+  height: 200px;
+  width: 200px;
+  object-fit: cover;
+}
+.details{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+}
+.title{
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 10px 0;
+  
+}
+.price{
+  font-size: 1rem;
+  font-weight: 900;
+  color: green;
+  padding: 10px 0;
+}
+.rating{
+  color: rgb(90, 90, 8);
+  font-size: 1rem;
+  font-weight: 400;
+  
+}
+.info button{
+  width: 200px;
+  height: 40px;
+  border: none;
+  outline: none;
+  background-color: coral;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+.info button:hover
+{
+  background-color: rgb(226, 78, 24);
+  cursor: pointer;
+}
+#btnremove{
+  background-color:rgb(17, 134, 95);
+}
+#btnremove:hover{
+  background-color: rgb(9, 230, 156);
+}
+#btnadd:hover{
+  background-color: rgb(121, 10, 224);
+}
+.cartitem{
+ 
+height: 100%;
+width: 80%;
+background: #eaeaea;
+margin: 20px auto;
+padding: 10px 0 50px 0;
+ 
+}
+.cart-title{
+  text-align: center;
+  margin: 10px auto;
+  font-size: 2rem;
+  color: brown;
+  border-bottom: 1px solid black;
+}
+.cart-title span{
+  color: darkcyan;
+  margin-left: 20px;
+}
+
+.cart-content{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  border-bottom:  1px solid black;
+
+}
+.cart-content .imgbox img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.cart-details{
+  display: flex;
+  align-items:justify;
+  justify-content: space-between;
+  flex-direction: column;
+  width: 100%;
+  margin: 0 80px;
+}
+.data{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.data #btnremove{
+  height: 50px;
+  width: 160px;
+  border: 0;
+  outline: 0;
+  margin: 0 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+    background-color: rgb(19, 219, 219);
+}
+.data #btnremove:hover{
+background-color: rgb(50, 136, 136);
+}
+.cart-quantity{
+  
+  border: 1px solid black;
+  width: 100px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+   border-radius: 3px;
+}
+.cart-quantity button{
+  border: none;
+  outline: none;
+  width: 30px;
+
+  text-align: center;
+  cursor: pointer;
+}
+
+.cart-quantity .number{
+  width: 30px;
+  border-right: 1px solid black;
+  border-left: 1px solid black;
+
+}
+.total{
+  float: right;
+  font-size: 2rem;
+  color: rgb(8, 209, 99);
+ margin: 20px 20px 0 0; 
+}
+.buy button{
+  width: 20%;
+  height: 50px;
+   margin: 50px 300px;
+   border: none;
+   outline: none;
+   background-color: coral;
+   cursor: pointer;
+   font-size: 1rem;
+   border-radius: 5px;
+}
+.buy button:hover{
+  background-color: rgb(199, 73, 28);
+}

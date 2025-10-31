@@ -1,0 +1,130 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+*{
+  margin: 0;
+  padding: 0;
+}
+.main{
+   height:100vh;
+  width: 100vw;
+  background:lightcoral ;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+.location{
+  height: 90%;
+  width: 90%;
+  box-shadow: 1px 1px 12px #fdfcfd;
+  overflow: scroll;
+}
+.location::-webkit-scrollbar{
+  display: none;
+}
+.hourly{
+  height: 100%;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+  gap: 5px;
+}
+
+.locationInfo{
+  width: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+margin: auto;
+padding:20px 0 ;
+}
+.forecast{
+  height: 90%;
+  width: 90%;
+  margin: auto;
+  padding: 10px 0;
+  
+}
+.cardaily{
+  width: 100%;
+  padding: 20px 0;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.hourcard{
+  width: 100%;
+  height: 100%;
+  box-shadow: 1px 1px 10px rgb(252, 252, 252);
+ /* // margin: 10px 10px 0 12px; */
+  background-color: rgb(88, 158, 216);
+}
+.hourcard .imgbox{
+  height: 100px;
+  width: 100px;
+}
+.hourcard .imgbox img{
+  width: 100%;
+  height: 100%;
+  margin: auto;
+  object-fit: cover;
+}
+.hourcard .info{
+  
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding-bottom: 10px;
+  flex-direction: column;
+}
+.main{
+  height: 100vh;
+  width: 100vw;
+  background-color: rgb(70, 194, 54);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.weather{
+  width: 80%;
+  height: 80%;
+  box-shadow: 1px 1px 12px #fdfcfc;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+}
+.inputbtn{
+  
+  margin: 10px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  height: 40px;
+  width: 50%;
+  background-color: lightgray;
+}
+input{
+  background: transparent;
+  border: none;
+  outline: none;
+  flex: 1;
+  margin-left: 10px;
+}
+ button{
+  width: 200px;
+  border: none;
+  outline: none;
+  background-color: chocolate;
+  cursor: pointer;
+  height: 40px;
+  border-radius: 10px;
+  font-size: 1rem;
+}

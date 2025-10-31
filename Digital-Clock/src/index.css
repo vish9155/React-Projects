@@ -1,0 +1,20 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+.clock{
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+  font-weight: 600;
+  font-style: italic;
+}
+.select{
+
+  color: black;
+  background: purple;
+
+}
